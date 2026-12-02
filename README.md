@@ -1,6 +1,6 @@
 # IndieLord Pixel Art Studio MCP 9.8 (PixelCore)
 
-**A pixel-art studio where the AI agent is the artist — not a bystander, not a button-presser.**
+**PixelCore doesn't generate images for AI. It gives AI a studio in which it can become an artist.**
 
 Scene planning, drawing, animation, visual review and export, all driven by the agent itself through MCP. No desktop software, no human at the mouse, no black-box image generator.
 
