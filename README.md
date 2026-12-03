@@ -4,9 +4,6 @@
 
 PixelCore does **not** generate images on its own. It gives your AI a complete cloud pixel-art workspace where the agent holds **full creative control** over planning, drawing, animation, visual review, and export — while teaching its controls gently by whispering optional cues instead of forcing rigid rules.
 
-## The core idea: a workspace the AI owns, guided by whispers
-
-Every other approach to "AI + pixel art" either takes control away from the AI or hands it a blind remote control. PixelCore gives the agent its **own studio**: the AI decides, draws, inspects its own work, corrects mistakes surgically, and ships clean pixel art. When a studio control can help, PixelCore whispers it once as an optional suggestion — never locking the agent into templates or canned outputs.
 
 | | Black-box image generators | Desktop editor wrappers (MCP bridges) | **PixelCore Studio** |
 |---|---|---|---|
