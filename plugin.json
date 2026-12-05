@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pixelcore",
+  "displayName": "PixelCore",
+  "version": "1.0.0",
+  "description": "Deterministic pixel-art studio for AI agents: plan scenes, draw sprites and animations, inspect renders, patch regions, and export GIF, APNG, or sprite sheets.",
+  "logo": "logo.png",
+  "suggestedPrompts": [
+    "Plan and draw a 32x32 knight sprite, check it at 1x and zoomed, then patch any flaws",
+    "Make a 4-frame walk cycle for a small robot and export it as a GIF and a sprite sheet",
+    "Draw a 64x64 night-time village scene with a fixed palette and export it as a PNG"
+  ],
+  "author": {
+    "name": "IndieLord",
+    "url": "https://apify.com/indielord"
+  },
+  "homepage": "https://apify.com/indielord/pixel-art-studio-mcp",
+  "repository": "https://github.com/Yangyan0012/pixel-art-studio-mcp",
+  "license": "Proprietary",
+  "keywords": [
+    "pixel-art",
+    "sprites",
+    "animation",
+    "gif",
+    "apng",
+    "sprite-sheet",
+    "game-art",
+    "rendering"
+  ]
+}

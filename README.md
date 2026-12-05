@@ -2,9 +2,8 @@
 
 **PixelCore doesn't generate images for AI. It gives AI a studio in which it can become an artist.**
 
-PixelCore does **not** generate images on its own. It gives your AI a complete cloud pixel-art workspace where the agent holds **full creative control** over planning, drawing, animation, visual review, and export — while teaching its controls gently by whispering optional cues instead of forcing rigid rules.
-
-
+PixelCore does **not** generate images on its own. It gives your AI a complete cloud pixel-art workspace where the agent holds **full creative control** over planning, drawing, animation, visual review, and export.
+ 
 | | Black-box image generators | Desktop editor wrappers (MCP bridges) | **PixelCore Studio** |
 |---|---|---|---|
 | **Who is the operator?** | Nobody: one prompt in, one baked image out | A human-style editor remote-controlled by the AI | **The AI, by design** |
@@ -71,6 +70,23 @@ Go to **Connectors → Add → Add custom connector**, enter `IndieLord Pixel Ar
 
 ### ChatGPT (Custom MCP)
 Go to **Plugins → + → Add custom MCP server**, paste `https://mcp.apify.com/?actors=indielord/pixel-art-studio-mcp`, and authenticate with Apify OAuth.
+
+### Antigravity (App, CLI, IDE)
+Install the plugin straight from this repository:
+```bash
+agy plugin install https://github.com/Yangyan0012/pixel-art-studio-mcp
+```
+Then open **Customizations → Installed**, select **PixelCore** and sign in with Apify OAuth. If your setup cannot use OAuth, add the server manually to `~/.gemini/config/mcp_config.json` with an optional `Authorization: Bearer <APIFY_TOKEN>` header:
+```json
+{
+  "mcpServers": {
+    "pixelcore": {
+      "serverUrl": "https://mcp.apify.com/?actors=indielord/pixel-art-studio-mcp",
+      "headers": { "Authorization": "Bearer YOUR_APIFY_TOKEN" }
+    }
+  }
+}
+```
 
 ### Cursor / VS Code / Generic MCP (`mcp.json`)
 ```json
