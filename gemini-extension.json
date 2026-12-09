@@ -1,0 +1,10 @@
+{
+  "name": "pixel-art-studio-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic pixel-art studio MCP for AI agents: plan scenes, draw sprites and animations, inspect renders, patch regions, and export GIF, APNG, or sprite sheets.",
+  "mcpServers": {
+    "pixelcore": {
+      "httpUrl": "https://mcp.apify.com/?actors=indielord/pixel-art-studio-mcp"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "studio": {
+      "serverUrl": "https://mcp.apify.com/?actors=indielord/pixel-art-studio-mcp"
+    }
+  }
+}
